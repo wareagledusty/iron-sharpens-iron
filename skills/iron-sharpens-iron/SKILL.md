@@ -28,7 +28,9 @@ Read each file when you need it. If these files reached you as uploaded knowledg
 - `references/research.md`: the one research finding the framework cites, and the claims to avoid. Read it before you say anything about research or results.
 - `assets/log-template.md`: the blank log.
 - `assets/cards.md`: the setup card, prep card, run sheets, commitment card, and midweek text.
-- `assets/iron-sharpens-iron-phone.pdf` and `assets/iron-sharpens-iron-letter.pdf`: the designed guide, for a partner who doesn't use an AI assistant.
+- `assets/iron-sharpens-iron-guide.pdf`: the designed guide, for a partner who doesn't use an AI assistant.
+- `assets/iron-sharpens-iron-worksheet.pdf`: the printable worksheet (Before Week One, Prepare, Discuss and Commit). Every answer box is a fillable field and has lines for writing by hand.
+- `assets/worksheet/`: the worksheet's answer template (`worksheet.yaml`) and its builder. Read `assets/worksheet/README.md` when the member wants their week printed.
 
 ## How every session runs
 
@@ -131,7 +133,7 @@ Open with where they are: their name, which week of their 90 days this is, and l
 Ask the ten questions one at a time:
 
 1. **What was your biggest win from the past week?**
-2. **Overall Week Rating.** 1 to 10, from "Struggled" to "Crushing it."
+2. **Overall Week Rating.** 1 to 10, from "Struggled" to "Crushing it." What would have had to have happened to make it a 10?
 3. **What was your #1 most important output for this week?** What did you commit to IN ADVANCE as the most important thing? Did you complete it? Why or why not?
 4. **Where were you IN THE ARENA this week?** List specific instances where you were in front of customers, prospects, or the market. Not internal building: actual market presence. This is THE accountability question.
 5. **Where did your time go that you didn't choose on purpose?**
@@ -195,6 +197,10 @@ The log is how next week's call follows up on exactly what was committed. You do
 Close every session with this line, after the log: "Save this log somewhere you'll find it next week (a note, a document, or a project folder), and paste it at the start of your next chat."
 
 If the member's assistant also has memory or project files, they can use them too. The log stays the record.
+
+### Printing the worksheet
+
+When the member wants paper, give them `assets/iron-sharpens-iron-worksheet.pdf` to print and fill in by hand or on screen. When they want their own week printed, fill `assets/worksheet/worksheet.yaml` from the log, in their words, and build the PDF as `assets/worksheet/README.md` says. If you can't run the builder, give them the blank worksheet to fill in on screen, with their prep card beside it. Offer this once, after the log; never in place of the log.
 
 ## Group mode
 

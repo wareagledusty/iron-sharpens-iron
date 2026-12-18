@@ -1,0 +1,47 @@
+# Iron Sharpens Iron worksheet: the answers.
+# Leave any answer blank ("") and the PDF prints an empty box you can type in or write in by hand.
+# Fill it in (by hand here, or by the Iron Sharpens Iron skill from the member's log) and the
+# same build prints the answers in the boxes. Field names follow the skill's log.
+# Dates are YYYY-MM-DD. Done is yes or no, never partly.
+
+brand: arcqus-group          # arcqus-ai when a member's AI tool fills it in
+member: ""
+partner: ""                  # partner, or the group's names in order
+standing_call: ""            # day and time; the call doesn't move
+
+before_week_one:
+  set: ""
+  ends: ""                   # 90 days after set
+  goals: ["", "", ""]        # one to three, each with a number, a date, or both
+  weekly: ""                 # what I'll do every week
+  floor: ""
+
+prep:
+  prepared_on: ""
+  biggest_win: ""
+  rating: null               # 1 to 10
+  to_ten: ""                 # what would have had to happen to make it a 10
+  number_one:
+    committed: ""            # last week's #1, exactly as it was written
+    done: null               # yes or no
+    why: ""
+  arena: ""
+  time_not_chosen: ""
+  goals_advanced: ""
+  identity: ""
+  need_from_partner: ""
+  next_week:                 # up to three; the first is your #1
+    - {commitment: "", goal: "", done_when: ""}
+    - {commitment: "", goal: "", done_when: ""}
+    - {commitment: "", goal: "", done_when: ""}
+  leverage: ""
+
+commit:
+  from_call: ""
+  partner_number_one: ""     # what your partner said, so you can follow up
+  number_one: ""             # exactly as you said it
+  moves: ""                  # the goal it moves
+  done_when: ""
+  two: ""
+  three: ""
+  midweek_text_sent: null    # yes or no

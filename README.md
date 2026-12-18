@@ -27,17 +27,17 @@ Then start a new chat and say: "Let's set up Iron Sharpens Iron."
 
 ## Your partner doesn't need AI
 
-If your partner would rather use paper, send them the guide as a PDF:
+If your partner would rather use paper, send them these:
 
-- [Phone size](skills/iron-sharpens-iron/assets/iron-sharpens-iron-phone.pdf)
-- [Letter size](skills/iron-sharpens-iron/assets/iron-sharpens-iron-letter.pdf)
+- [The guide](skills/iron-sharpens-iron/assets/iron-sharpens-iron-guide.pdf): two pages, how the 30 minutes run.
+- [The worksheet](skills/iron-sharpens-iron/assets/iron-sharpens-iron-worksheet.pdf): fill it in on screen or print it.
 
 ## What's in the folder
 
 - `iron-sharpens-iron.zip`: the skill folder, zipped and ready to upload.
 - `skills/iron-sharpens-iron/SKILL.md`: the instructions the AI follows.
 - `skills/iron-sharpens-iron/references/`: the full guide, the follow-up questions, group mode, the log rules and the research note.
-- `skills/iron-sharpens-iron/assets/`: the blank log, the cards and run sheets, and the two PDFs.
+- `skills/iron-sharpens-iron/assets/`: the blank log, the cards and run sheets, the guide and worksheet PDFs, and `worksheet/`, which prints a filled-in week.
 - `skills/iron-sharpens-iron/INSTALL.md`: setup steps for each AI assistant.
 
 ## Privacy

@@ -1,0 +1,101 @@
+# Iron Sharpens Iron guide: the words. Source: Full Text V4 (locked 2026-11-14, AI block 2026-11-17).
+# Change the words here, never in the PDFs. Markup: **bold**, *italic (Raleway only)*, [text](url), ^1 for the footnote mark.
+version: V4
+title: Iron Sharpens Iron
+subtitle: The 30-Minute Weekly Accountability Framework
+author: Dusty Holcomb
+org: Arcqus Group
+
+why:
+  heading: Why this works
+  quote: We'll let ourselves down long before we'll let another person down.
+  paragraphs:
+    - Self-discipline is hard. A promise you make to yourself is easy to quietly renegotiate. A promise you make to someone else isn't.
+    - So you build guardrails. You surround yourself with people you can make a commitment to, and people who will hold you to it.
+    - The research points the same way. A 2016 review of 138 experiments, covering nearly 20,000 people, found that people who tracked their progress reached their goals more often. The effect was larger when they reported that progress to someone else.^1
+  emphasis: That's what this framework does. You make a specific commitment, you write it down, and one other person looks at it with you every week.
+  proverb: Proverbs 27:17 says iron sharpens iron. It isn't easy to be sharpened. You have to choose it, and you have to do it before the blade gets dull. You also can't show up to be sharpened if you aren't willing to sharpen.
+
+overview:
+  eyebrow: The framework
+  heading: The whole framework on one page
+  once: "**Once:** Before Week One. Set your 90-day goals, your weekly behaviors, and your floor."
+  lead: "**Every week, three steps:**"
+  steps:
+    - {lead: Prepare., text: "Each of you answers ten questions on your own, before the call. About five minutes."}
+    - {lead: Discuss., text: "A 30-minute call, run from what you each prepared."}
+    - {lead: Commit., text: "End the call by speaking your commitment out loud and writing it down. Then do it."}
+  after: One text midweek. Next week, you start by following up on exactly what you committed to.
+
+before:
+  eyebrow: Once
+  heading: Before Week One
+  intro: Do this once, before your first call. Each of you answers these three questions, then you share them with each other. Every weekly call measures against them.
+  questions:
+    - {q: "What are you trying to accomplish in the next 90 days?", d: "One to three goals, each with a number, a date, or both."}
+    - {q: "What would you do every week that makes those goals happen?", d: ""}
+    - {q: "What's your floor?", d: "The minimum you'll hold yourself to, even on a bad week."}
+
+prepare:
+  eyebrow: Step 1 of 3
+  heading: Prepare
+  intro: Answer these on your own, in writing, before the call. Send them to your partner ahead of time if you can. Be honest. A bad week written down honestly is worth more than a good week dressed up.
+  questions:
+    - {q: "What was your biggest win from the past week?", d: ""}
+    - {q: "Overall Week Rating", d: "1 to 10, from \"Struggled\" to \"Crushing it.\" What would have had to have happened to make it a 10?"}   # 2026-12-18 Dusty added the second sentence
+    - {q: "What was your #1 most important output for this week?", d: "What did you commit to IN ADVANCE as the most important thing? Did you complete it? Why or why not?"}
+    - {q: "Where were you IN THE ARENA this week?", d: "List specific instances where you were in front of customers, prospects, or the market. Not internal building: actual market presence. This is THE accountability question."}
+    - {q: "Where did your time go that you didn't choose on purpose?", d: ""}
+    - {q: "Which of your 90-day goals did this week advance?", d: "Connect this week's work to your current 90-day plan. If the answer is 'none' or 'unclear,' that's important data."}
+    - {q: "Identity check", d: "What old identity patterns showed up this week (if any)? What evidence proves the new identity is alive?"}
+    - {q: "What do you most need from your partner this week?", d: "Be specific. Examples: pitch practice, technical troubleshooting, accountability on a specific threat, strategic thinking on a topic."}
+    - {q: "Next week: up to three commitments.", d: "Mark your #1, the goal it moves, and how you'll know it's done."}
+    - {q: "One thing to leverage", d: "Based on this week's patterns, what's ONE thing you can do to get better results with the same or less effort?"}
+  phone_split: [3, 7]   # phone pages break after these question numbers
+
+discuss:
+  eyebrow: Step 2 of 3
+  heading: Discuss
+  intro: Thirty minutes. Same time every week. The call doesn't move.
+  table_label: The 30-minute call
+  rows:
+    - {time: "0 to 3 min", text: "**Biggest win.** Each of you shares yours. Every call starts here."}
+    - {time: "3 to 13 min", text: "**Partner A** walks through their prep. Partner B presses on two things: the #1 output and the arena."}
+    - {time: "13 to 23 min", text: "**Partner B** walks through their prep. Partner A presses the same way."}
+    - {time: "23 to 30 min", text: "**Commit.** Step 3, below."}
+  quote: We very intentionally seek to avoid a gap mindset and focus on the gains.
+  credit: "The gap and the gain come from Dan Sullivan and Benjamin Hardy's book, *The Gap and The Gain*."
+  pressing: "**When you're the one pressing:** ask, don't fix. \"Did you do it?\" comes before \"Here's what I'd do.\" When your partner missed, the question is \"What did you choose instead?\" Then help them choose again."
+
+commit:
+  eyebrow: Step 3 of 3
+  heading: Commit
+  intro: The last seven minutes decide whether the call mattered.
+  steps:
+    - {lead: Say it out loud., text: "Each of you speaks your #1 commitment for the coming week to the other."}
+    - {lead: Write it down., text: "Exactly as you said it, with how you'll know it's done."}
+    - {lead: Do it., text: ""}
+  midweek: "**Midweek:** send your partner one text. One line on where your #1 stands."
+  next: "**Next week:** you open the follow-up on exactly what you wrote down. Prepare question 3 asks it for you. You either did it or you didn't, and you own the answer either way."
+
+start:
+  eyebrow: Your next step
+  heading: Start this week
+  paragraphs:
+    - You don't need a weekend away to start. You need 30 minutes a week with one person. Get clear on what you're each trying to do, align on the behaviors that make it happen, and execute.
+    - That call is the most important one I have every week.
+  quote: Find someone in your circle you'll be accountable to, and who will hold you accountable.
+
+ai:
+  eyebrow: Free AI version
+  heading: Run the whole framework in Claude or ChatGPT.
+  paragraphs:
+    - It asks the ten questions, keeps your commitments, and opens every week on your biggest win.
+    - It works in Claude on any plan and in ChatGPT on Plus or higher.
+    - On a company account, your admin may need to allow it.
+    - It doesn't replace your partner. It keeps the two of you on the framework.
+  setup: "Set it up at [arcq.us/Iron-Sharpens-Iron-AI](https://arcq.us/Iron-Sharpens-Iron-AI)."
+  qr_url: https://arcq.us/Iron-Sharpens-Iron-AI   # letter only
+
+footnote: "Harkin, B., Webb, T. L., Chang, B. P. I., Prestwich, A., Conner, M., Kellar, I., Benn, Y., and Sheeran, P. (2016). Does monitoring goal progress promote goal attainment? A meta-analysis of the experimental evidence. *Psychological Bulletin*, 142(2), 198-229. [https://doi.org/10.1037/bul0000025](https://doi.org/10.1037/bul0000025)"
+notice: Free to use and share. Not for resale. © 2026 Arcqus Group.

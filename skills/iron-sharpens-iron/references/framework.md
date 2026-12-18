@@ -59,7 +59,7 @@ Answer these on your own, in writing, before the call. Send them to your partner
 **1. What was your biggest win from the past week?**
 
 **2. Overall Week Rating**
-1 to 10, from "Struggled" to "Crushing it."
+1 to 10, from "Struggled" to "Crushing it." What would have had to have happened to make it a 10?
 
 **3. What was your #1 most important output for this week?**
 What did you commit to IN ADVANCE as the most important thing? Did you complete it? Why or why not?
@@ -116,6 +116,22 @@ The last seven minutes decide whether the call mattered.
 **Midweek:** send your partner one text. One line on where your #1 stands.
 
 **Next week:** you open the follow-up on exactly what you wrote down. Prepare question 3 asks it for you. You either did it or you didn't, and you own the answer either way.
+
+---
+
+## Free AI version
+
+**Run the whole framework in Claude or ChatGPT.**
+
+It asks the ten questions, keeps your commitments, and opens every week on your biggest win.
+
+It works in Claude on any plan and in ChatGPT on Plus or higher.
+
+On a company account, your admin may need to allow it.
+
+It doesn't replace your partner. It keeps the two of you on the framework.
+
+Set it up at arcq.us/Iron-Sharpens-Iron-AI.
 
 ---
 

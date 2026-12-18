@@ -11,7 +11,7 @@
       "name": "iron-sharpens-iron",
       "source": "./",
       "description": "Runs Iron Sharpens Iron, Dusty Holcomb's 30-minute weekly accountability framework, for two partners or a group of three to five.",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "author": {
         "name": "Dusty Holcomb, Arcqus Group"
       },

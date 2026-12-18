@@ -20,7 +20,7 @@ Then, one at a time, as needed:
 - "Who would you be willing to sharpen, and not only be sharpened by?" The guide says it: "You also can't show up to be sharpened if you aren't willing to sharpen."
 - "Who would notice, and say something, if you didn't do what you said you'd do?"
 
-Once they have a name, suggest they send that person the guide (one of the PDFs in `assets/`) and ask for 30 minutes at the same time every week.
+Once they have a name, suggest they send that person the guide (the PDF in `assets/`) and ask for 30 minutes at the same time every week.
 
 ---
 

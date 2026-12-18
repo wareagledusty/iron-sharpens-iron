@@ -1,0 +1,184 @@
+{#- Iron Sharpens Iron worksheet. Brand delivery-page look (masthead, Playfair Medium, Raleway, navy and gold).
+    Every answer box stretches so each page fills to the footer. A blank answer is a fillable PDF field
+    with ruled lines for handwriting; a filled answer prints the member's words. Playfair is never italic. -#}
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>{{ t.title }} Worksheet</title>
+<style>
+  @font-face { font-family:'Playfair'; src:url('{{ font_dir }}/PlayfairDisplay-VariableFont_wght.ttf'); font-weight:400 900; font-style:normal; }
+  @font-face { font-family:'Raleway'; src:url('{{ font_dir }}/Raleway-VariableFont_wght.ttf'); font-weight:100 900; font-style:normal; }
+  @font-face { font-family:'Raleway'; src:url('{{ font_dir }}/Raleway-Italic-VariableFont_wght.ttf'); font-weight:100 900; font-style:italic; }
+  @font-face { font-family:'Cinzel'; src:url('{{ font_dir }}/Cinzel-VariableFont_wght.ttf'); font-weight:400 900; font-style:normal; }
+  :root{ --navy:#00263C; --gold:#8D744B; --tint:#EEE7DB; --ink:#111111; --gray:#6B6B6B; --faint:#a09a90; --hair:#dcd6ca; --rule:#e6e0d4; }
+  @page{ size:Letter; margin:0.45in 0.55in 0.5in 0.55in;
+    @bottom-center{ content:"{{ footer_left }}"; font-family:'Raleway'; font-size:6.6pt; color:var(--faint); letter-spacing:.03em; }
+    @bottom-right{ content:"{{ footer_right }}" counter(page) " of " counter(pages); font-family:'Raleway'; font-size:6.6pt; color:var(--faint); letter-spacing:.03em; } }
+  *{ box-sizing:border-box; }
+  body{ margin:0; font-family:'Raleway'; color:var(--ink); font-size:8.5pt; line-height:1.3; }
+  .sheet{ height:9.98in; display:flex; flex-direction:column; break-after:page; }
+  .sheet:last-child{ break-after:auto; }
+  .mast{ display:flex; justify-content:space-between; align-items:baseline; border-bottom:0.75pt solid var(--navy); padding-bottom:4px; margin-bottom:10px; flex:none; }
+  .mast .wm{ font-family:'Cinzel'; font-weight:600; font-size:7.4pt; color:var(--navy); letter-spacing:.24em; }
+  .mast .dt{ font-style:italic; font-size:8pt; color:var(--gray); }
+  .title{ font-family:'Playfair'; font-weight:500; color:var(--navy); font-size:22pt; line-height:1.05; margin:0 0 2px; flex:none; }
+  .title .n{ color:var(--gold); margin-right:8px; }
+  .eyebrow{ font-style:italic; color:var(--gold); font-size:7.5pt; font-weight:600; margin:0 0 4px; flex:none; }
+  .intro{ font-size:8.6pt; margin:0 0 8px; flex:none; }
+  .meta{ display:flex; gap:12px; margin:2px 0 10px; flex:none; }
+  .meta .f{ flex:1; }
+  .meta .f.wide{ flex:2; }
+  .lab{ font-weight:700; color:var(--navy); font-size:7pt; letter-spacing:.08em; text-transform:uppercase; margin-bottom:2px; }
+  .line{ border-bottom:0.75pt solid var(--navy); height:18px; position:relative; font-size:9pt; color:var(--navy); padding:2px 2px 0; }
+  .q{ display:flex; flex-direction:column; flex:1 1 0; min-height:0; margin-bottom:9px; }
+  .q.fixed{ flex:none; }
+  .qh{ flex:none; display:flex; gap:7px; align-items:baseline; }
+  .qn{ font-family:'Playfair'; font-weight:500; color:var(--gold); font-size:11pt; min-width:14px; }
+  .qt{ font-weight:700; color:var(--navy); font-size:9pt; }
+  .qd{ flex:none; color:var(--gray); font-style:italic; font-size:7.6pt; margin:1px 0 3px 21px; }
+  .box{ flex:1 1 0; min-height:0.45in; position:relative; border:0.75pt solid var(--hair); border-left:2.5pt solid var(--gold);
+    background-image:repeating-linear-gradient(to bottom, transparent 0, transparent 21px, var(--rule) 21px, var(--rule) 22px); background-origin:content-box;
+    padding:4px 8px; margin-left:21px; }
+  .box.val{ background-image:none; font-size:9.2pt; color:var(--navy); line-height:1.4; }
+  textarea, input[type=text]{ appearance:auto; position:absolute; left:0; top:0; width:100%; height:100%; border:none; background:transparent;
+    font-family:'Raleway'; font-size:9pt; color:var(--navy); padding:4px 8px; }
+  .line input[type=text]{ padding:0 2px; }
+  input[type=checkbox]{ appearance:auto; position:absolute; left:0; top:0; width:100%; height:100%; margin:0; padding:0; border:none; }
+  .opt{ display:inline-block; margin-right:14px; white-space:nowrap; }
+  .ck{ position:relative; display:inline-block; width:11px; height:11px; border:0.75pt solid var(--navy); margin-right:3px; vertical-align:-1px; text-align:center; font-size:7pt; line-height:8px; color:var(--navy); }
+  .ck input[type=checkbox]{ width:11px; height:11px; font-size:11px; }
+  .dot input[type=checkbox]{ width:17px; height:17px; font-size:17px; }
+  .ck.on{ background:var(--navy); }
+  .rate{ display:flex; gap:9px; margin:3px 0 0 21px; align-items:center; flex:none; }
+  .rate .end{ font-style:italic; color:var(--gray); font-size:7.4pt; }
+  .dot{ position:relative; width:17px; height:17px; border:0.75pt solid var(--navy); border-radius:50%; text-align:center; font-size:7.6pt; line-height:15px; color:var(--navy); }
+  .dot.on{ background:var(--navy); color:#fff; }
+  .said{ position:relative; margin:2px 0 4px 21px; background:var(--tint); padding:4px 8px; font-size:8.6pt; color:var(--navy); flex:none; }
+  .said .lab{ display:inline; margin-right:5px; }
+  .yn{ margin:0 0 4px 21px; font-size:8.4pt; flex:none; }
+  .yn span{ margin-right:14px; }
+  .grid{ display:flex; flex-direction:column; flex:1 1 0; margin-left:21px; border-left:2.5pt solid var(--gold); }
+  .grid .gh, .grid .gr{ display:flex; }
+  .grid .gr{ flex:1 1 0; min-height:0.4in; border-bottom:0.5pt solid var(--hair); }
+  .grid .gh div{ font-weight:700; color:var(--navy); font-size:7pt; letter-spacing:.08em; text-transform:uppercase; padding:2px 6px; }
+  .grid .c{ position:relative; padding:4px 6px; font-size:9pt; color:var(--navy); border-right:0.5pt solid var(--hair); }
+  .grid .c.k{ flex:none; width:24px; font-family:'Playfair'; font-weight:500; color:var(--gold); font-size:10pt; }
+  .grid .c1{ flex:2.2; } .grid .c2{ flex:1.3; } .grid .c3{ flex:1.5; border-right:none; }
+  .goal{ display:flex; flex:1 1 0; min-height:0; margin-bottom:5px; align-items:stretch; }
+  .gk{ flex:none; width:21px; font-family:'Playfair'; font-weight:500; color:var(--gold); font-size:10pt; padding-top:3px; }
+  .box.inrow{ margin-left:0; flex:1 1 auto; width:100%; }
+  .run{ flex:none; margin:0 0 9px; }
+  .row{ display:flex; gap:12px; align-items:baseline; padding:3px 0; border-bottom:0.5pt solid var(--hair); }
+  .row .t{ flex:1; } .row .tag{ font-style:italic; font-weight:700; font-size:7.4pt; color:var(--gold); }
+  .lead{ color:var(--navy); font-weight:700; }
+  .pair{ display:flex; gap:14px; flex:none; margin:0 0 9px 21px; }
+  .pair > div{ flex:1; }
+  .note{ flex:none; font-size:8pt; color:var(--ink); margin:2px 0 0; }
+  .note .lead{ margin-right:3px; }
+</style></head><body>
+{%- macro mast(right) -%}<div class="mast"><span class="wm">{{ wordmark }}</span><span class="dt">{{ right }}</span></div>{%- endmacro %}
+{%- macro field(name, value) -%}{% if value %}{{ value }}{% else %}<input type="text" name="{{ name }}">{% endif %}{%- endmacro %}
+{%- macro cell(name, value) -%}{% if value %}{{ value }}{% else %}<textarea name="{{ name }}"></textarea>{% endif %}{%- endmacro %}
+{%- macro box(name, value, cls='') -%}
+<div class="box{% if value %} val{% endif %} {{ cls }}">{% if value %}{{ value }}{% else %}<textarea name="{{ name }}"></textarea>{% endif %}</div>
+{%- endmacro %}
+{%- macro q(n, item, name, value, cls='') -%}
+<div class="q {{ cls }}"><div class="qh"><span class="qn">{{ n }}</span><span class="qt">{{ item.q }}</span></div>
+{% if item.d %}<div class="qd">{{ item.d }}</div>{% endif %}{{ box(name, value) }}</div>
+{%- endmacro %}
+{%- macro yesno(name, v) -%}
+<span class="opt"><span class="ck{% if v %} on{% endif %}">{% if v is none %}<input type="checkbox" name="{{ name }}_yes">{% endif %}</span> Yes</span><span class="opt"><span class="ck{% if v is not none and not v %} on{% endif %}">{% if v is none %}<input type="checkbox" name="{{ name }}_no">{% endif %}</span> No</span>
+{%- endmacro %}
+
+{# ---------- Sheet 1: Before Week One ---------- #}
+<div class="sheet">
+  {{ mast(t.subtitle) }}
+  <div class="eyebrow">{{ t.before.eyebrow }}</div>
+  <div class="title">{{ t.before.heading }}</div>
+  <p class="intro">{{ t.before.intro }}</p>
+  <div class="meta">
+    <div class="f"><div class="lab">Member</div><div class="line">{{ field('member', a.member) }}</div></div>
+    <div class="f"><div class="lab">Partner or group members</div><div class="line">{{ field('partner', a.partner) }}</div></div>
+    <div class="f"><div class="lab">Standing call</div><div class="line">{{ field('standing_call', a.standing_call) }}</div></div>
+  </div>
+  <div class="meta">
+    <div class="f"><div class="lab">Set</div><div class="line">{{ field('set', b.set) }}</div></div>
+    <div class="f"><div class="lab">90 days ends</div><div class="line">{{ field('ends', b.ends) }}</div></div>
+    <div class="f wide"></div>
+  </div>
+  <div class="q" style="flex:1.6 1 0">
+    <div class="qh"><span class="qn">1</span><span class="qt">{{ t.before.questions[0].q }}</span></div>
+    <div class="qd">{{ t.before.questions[0].d }}</div>
+    {% for g in b.goals %}<div class="goal"><span class="gk">{{ loop.index }}</span>{{ box('goal_' ~ loop.index, g, 'inrow') }}</div>{% endfor %}
+  </div>
+  {{ q(2, t.before.questions[1], 'weekly', b.weekly) }}
+  {{ q(3, t.before.questions[2], 'floor', b.floor) }}
+</div>
+
+{# ---------- Sheet 2: Prepare, questions 1 to 5 ---------- #}
+<div class="sheet">
+  {{ mast(t.subtitle) }}
+  <div class="eyebrow">{{ t.prepare.eyebrow }}</div>
+  <div class="title"><span class="n">1</span>{{ t.prepare.heading }}</div>
+  <p class="intro">{{ t.prepare.intro }}</p>
+  <div class="meta">
+    <div class="f"><div class="lab">Member</div><div class="line">{{ field('member_p', a.member) }}</div></div>
+    <div class="f"><div class="lab">Prepared on</div><div class="line">{{ field('prepared_on', p.prepared_on) }}</div></div>
+    <div class="f"></div>
+  </div>
+  {{ q(1, t.prepare.questions[0], 'q1', p.biggest_win) }}
+  <div class="q"><div class="qh"><span class="qn">2</span><span class="qt">{{ t.prepare.questions[1].q }}</span></div>
+    <div class="qd">{{ t.prepare.questions[1].d }}</div>
+    <div class="rate">{% for i in range(1, 11) %}<span class="dot{% if p.rating == i %} on{% endif %}">{{ i }}{% if p.rating is none %}<input type="checkbox" name="rating_{{ i }}">{% endif %}</span>{% endfor %}{% if p.rating_words %}<span style="font-size:9pt;color:var(--navy);margin-left:6px">{{ p.rating_words }}</span>{% endif %}</div>
+    <div style="height:4px;flex:none"></div>{{ box('q2_ten', p.to_ten) }}
+  </div>
+  <div class="q" style="flex:1.4 1 0"><div class="qh"><span class="qn">3</span><span class="qt">{{ t.prepare.questions[2].q }}</span></div>
+    <div class="qd">{{ t.prepare.questions[2].d }}</div>
+    <div class="said"><span class="lab">#1</span>{{ field('q3_committed', p.number_one.committed) }}</div>
+    <div class="yn">{{ yesno('q3_done', p.number_one.done) }}</div>
+    {{ box('q3_why', p.number_one.why) }}</div>
+  {{ q(4, t.prepare.questions[3], 'q4', p.arena, '') }}
+  {{ q(5, t.prepare.questions[4], 'q5', p.time_not_chosen) }}
+</div>
+
+{# ---------- Sheet 3: Prepare, questions 6 to 10 ---------- #}
+<div class="sheet">
+  {{ mast(t.subtitle) }}
+  <div class="eyebrow">{{ t.prepare.eyebrow }}</div>
+  <div class="title"><span class="n">1</span>{{ t.prepare.heading }}</div>
+  {{ q(6, t.prepare.questions[5], 'q6', p.goals_advanced) }}
+  {{ q(7, t.prepare.questions[6], 'q7', p.identity) }}
+  {{ q(8, t.prepare.questions[7], 'q8', p.need_from_partner) }}
+  <div class="q" style="flex:1.5 1 0"><div class="qh"><span class="qn">9</span><span class="qt">{{ t.prepare.questions[8].q }}</span></div>
+    <div class="qd">{{ t.prepare.questions[8].d }}</div>
+    <div class="grid">
+      <div class="gh"><div style="width:24px"></div><div class="c1">Commitment</div><div class="c2">Goal it moves</div><div class="c3">Done when</div></div>
+      {% for n in p.next_week %}<div class="gr"><div class="c k">{{ '#1' if loop.first else loop.index }}</div>
+        <div class="c c1">{{ cell('nw' ~ loop.index ~ '_c', n.commitment) }}</div><div class="c c2">{{ cell('nw' ~ loop.index ~ '_g', n.goal) }}</div><div class="c c3">{{ cell('nw' ~ loop.index ~ '_d', n.done_when) }}</div></div>{% endfor %}
+    </div></div>
+  {{ q(10, t.prepare.questions[9], 'q10', p.leverage) }}
+</div>
+
+{# ---------- Sheet 4: Discuss and Commit ---------- #}
+<div class="sheet">
+  {{ mast(t.subtitle) }}
+  <div class="eyebrow">{{ t.discuss.eyebrow }}</div>
+  <div class="title"><span class="n">2</span>{{ t.discuss.heading }}</div>
+  <p class="intro">{{ t.discuss.intro }}</p>
+  <div class="run">{% for r in t.discuss.rows %}<div class="row"><span class="t"><span class="lead">{{ r.lead }}</span> {{ r.text }}</span><span class="tag">{{ r.time }}</span></div>{% endfor %}</div>
+  <p class="note"><span class="lead">{{ t.discuss.pressing_lead }}</span>{{ t.discuss.pressing }}</p>
+  <div class="q" style="margin-top:8px"><div class="qh"><span class="qn"></span><span class="qt">{{ labels.partner_number_one }}</span></div>{{ box('partner_number_one', c.partner_number_one) }}</div>
+  <div class="eyebrow" style="margin-top:4px">{{ t.commit.eyebrow }}</div>
+  <div class="title"><span class="n">3</span>{{ t.commit.heading }}</div>
+  <p class="intro">{{ t.commit.intro }}</p>
+  <div class="meta"><div class="f"><div class="lab">From the call on</div><div class="line">{{ field('from_call', c.from_call) }}</div></div><div class="f wide"></div></div>
+  <div class="q" style="flex:1.3 1 0"><div class="qh"><span class="qn">#1</span><span class="qt">{{ t.commit.steps[0].lead }} {{ t.commit.steps[1].lead }}</span></div>
+    <div class="qd">{{ t.commit.steps[1].text }}</div>{{ box('number_one', c.number_one) }}</div>
+  <div class="pair">
+    <div><div class="lab">Moves (goal)</div><div class="line">{{ field('moves', c.moves) }}</div></div>
+    <div><div class="lab">Done when</div><div class="line">{{ field('done_when', c.done_when) }}</div></div></div>
+  <div class="pair">
+    <div><div class="lab">2</div><div class="line">{{ field('two', c.two) }}</div></div>
+    <div><div class="lab">3</div><div class="line">{{ field('three', c.three) }}</div></div></div>
+  <p class="note"><span class="lead">{{ t.commit.midweek_lead }}</span>{{ t.commit.midweek }}
+    &nbsp; {{ yesno('midweek', c.midweek_text_sent) }}</p>
+</div>
+</body></html>

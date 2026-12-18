@@ -32,7 +32,7 @@ IRON SHARPENS IRON: PREP FOR [YYYY-MM-DD]
 [Name]
 
 1. Biggest win: [answer]
-2. Week rating: [n] / 10
+2. Week rating: [n] / 10. To make it a 10: [answer]
 3. My #1 last week: "[as written in the log]" Done: [yes or no]. [why, in one line]
 4. In the arena: [answer]
 5. Time I didn't choose: [answer]

@@ -4,13 +4,13 @@ Iron Sharpens Iron is an AI skill that runs the 30-minute weekly accountability 
 
 It's built on the open Agent Skills standard (agentskills.io), so the same folder works in any AI assistant that supports skills. If yours doesn't, there's a way to run it in any AI chat at the end of this page.
 
-Your partner doesn't need the skill. If they'd rather use paper, send them one of the PDFs in the `assets` folder.
+Your partner doesn't need the skill. If they'd rather use paper, send them the guide PDF in the `assets` folder, and the worksheet to print.
 
 ## What's in the folder
 
 - `SKILL.md`: the instructions the AI follows.
 - `references/`: the full guide, the follow-up questions, group mode, the log rules, and the research note.
-- `assets/`: the blank log, the cards and run sheets, and the guide as two PDFs (phone and letter size).
+- `assets/`: the blank log, the cards and run sheets, the guide as a PDF, and the printable, fillable worksheet with its answer template and builder.
 - `INSTALL.md`: this page.
 
 Upload the zip file as it is. Don't unzip it first, unless you're using the "Any AI chat" route below.

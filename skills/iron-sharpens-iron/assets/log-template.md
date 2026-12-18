@@ -38,7 +38,7 @@ Done when:
 
 Prepared on: YYYY-MM-DD
 1. Biggest win:
-2. Week rating:
+2. Week rating, and what would have made it a 10:
 3. #1 last week, and done (yes or no):
 4. In the arena:
 5. Time I didn't choose:

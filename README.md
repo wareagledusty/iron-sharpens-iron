@@ -12,7 +12,7 @@ It keeps a short log you bring back each week, so every call follows up on exact
 
 ## Get it
 
-**Download:** go to [Releases](https://github.com/wareagledusty/iron-sharpens-iron/releases/latest) and download `iron-sharpens-iron.zip`. Then follow [INSTALL.md](skills/iron-sharpens-iron/INSTALL.md) for Claude, ChatGPT, Gemini, a custom assistant, or any AI chat. Upload the zip as it is.
+**Download:** [download iron-sharpens-iron.zip](https://github.com/wareagledusty/iron-sharpens-iron/raw/main/iron-sharpens-iron.zip). Then follow [INSTALL.md](skills/iron-sharpens-iron/INSTALL.md) for Claude, ChatGPT, Gemini, a custom assistant, or any AI chat. Upload the zip as it is.
 
 **Claude Code:** add this repo as a plugin marketplace, then install the plugin.
 
@@ -34,6 +34,7 @@ If your partner would rather use paper, send them the guide as a PDF:
 
 ## What's in the folder
 
+- `iron-sharpens-iron.zip`: the skill folder, zipped and ready to upload.
 - `skills/iron-sharpens-iron/SKILL.md`: the instructions the AI follows.
 - `skills/iron-sharpens-iron/references/`: the full guide, the follow-up questions, group mode, the log rules and the research note.
 - `skills/iron-sharpens-iron/assets/`: the blank log, the cards and run sheets, and the two PDFs.

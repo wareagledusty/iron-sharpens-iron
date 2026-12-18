@@ -1,0 +1,25 @@
+{
+  "name": "iron-sharpens-iron",
+  "owner": {
+    "name": "Dusty Holcomb, Arcqus Group"
+  },
+  "metadata": {
+    "description": "Iron Sharpens Iron, a free AI skill for weekly accountability partners and small groups."
+  },
+  "plugins": [
+    {
+      "name": "iron-sharpens-iron",
+      "source": "./",
+      "description": "Runs Iron Sharpens Iron, Dusty Holcomb's 30-minute weekly accountability framework, for two partners or a group of three to five.",
+      "version": "2.1.0",
+      "author": {
+        "name": "Dusty Holcomb, Arcqus Group"
+      },
+      "homepage": "https://github.com/wareagledusty/iron-sharpens-iron",
+      "repository": "https://github.com/wareagledusty/iron-sharpens-iron",
+      "license": "LicenseRef-Iron-Sharpens-Iron",
+      "keywords": ["accountability", "accountability partner", "weekly review", "goals", "leadership", "agent skills"],
+      "category": "productivity"
+    }
+  ]
+}
